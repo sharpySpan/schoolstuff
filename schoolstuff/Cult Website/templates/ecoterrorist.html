@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/steps-mono" type="text/css"/>
+    <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'StepsMonoRegular', monospace;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      background: transparent;
+      color: #fff;
+      position: relative;
+      z-index: 1;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      z-index: -2;
+    }
+
+    video#bg-video {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    h1, h4 {
+      font-size: 24px;
+      font-weight: 500;
+      margin: 0 0 20px;
+      color: #fff;
+    }
+
+    .video-placeholder {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #fff;
+      margin: 0;
+    }
+
+    .wip-accordion {
+      margin-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.3);
+      padding-top: 14px;
+    }
+
+    .wip-toggle {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      text-align: left;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .wip-toggle:hover {
+      background: rgba(0, 0, 0, 0.85);
+    }
+
+    .wip-panel {
+      margin-top: 12px;
+    }
+
+    .wip-links {
+      margin-bottom: 18px;
+    }
+
+    .wip-links h2 {
+      font-size: 15px;
+      font-weight: 500;
+      margin: 0 0 10px;
+      color: #fff;
+    }
+
+    .wip-links ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .wip-links li + li {
+      margin-top: 8px;
+    }
+
+    .wip-links a,
+    .wip-file-link {
+      color: #64b5f6;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+
+    .wip-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .wip-gallery img,
+    .wip-gallery video {
+      width: 100%;
+      display: block;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: #000;
+    }
+
+    .wip-gallery figcaption {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #ccc;
+    }
+    </style>
+  </head>
+  <body>
+  
+    <video id="bg-video" autoplay muted loop>
+      <source src="{{ url_for('img_file', filename='background.mp4') }}" type="video/mp4">
+    </video>
+
+    <h1>A revolutionaries eco cabin</h1>
+    <h4> - Yoran Span</h4>
+
+    <video autoplay controls style="width: 100%; aspect-ratio: 16/9; display: block; margin-bottom: 20px;">
+      <source src="{{ url_for('img_file', filename='Long Teaser.mp4') }}" type="video/mp4">
+    </video>
+
+    <p>
+  In this work I want to show the life, thoughts and shaping of someone who stands on the brink of a choice.
+
+  A critical choice for our planet, a radical choice perhaps. A choice that many don't fully understand. One that shapes lives and, not least, saves others.
+
+  In this room lies the foundation and beginnings of someone who puts Earth first.
+
+  In this work I explore their cabin.</p>
+
+    <section class="wip-accordion">
+      <button class="wip-toggle" type="button" aria-expanded="false" aria-controls="wip-panel" id="wip-toggle">
+        WIP concept archive (click to open)
+      </button>
+      <div class="wip-panel" id="wip-panel" hidden>
+        <p>
+          Here i have some of the information and content that i have been working of off.
+        </p><br><br>
+        <div class="wip-links">
+          <h2>Reference links</h2>
+          <ul>
+            <li><a href="https://www.youtube.com/watch?v=iVXsjWxaTFQ" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=iVXsjWxaTFQ</a></li>
+            <li><a href="https://youtu.be/4emvv2kyATM?si=yiMkWY73WpUjH6Uq" target="_blank" rel="noopener noreferrer">https://youtu.be/4emvv2kyATM?si=yiMkWY73WpUjH6Uq</a></li>
+            <li><a href="https://youtu.be/eVCxFMR7Lp4?si=qETKnLnqifNft6gB" target="_blank" rel="noopener noreferrer">https://youtu.be/eVCxFMR7Lp4?si=qETKnLnqifNft6gB</a></li>
+            <li><a href="https://www.youtube.com/watch?v=AgFDb7JVPaY" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=AgFDb7JVPaY</a></li>
+          </ul>
+        </div>
+
+        <div class="wip-gallery">
+          <figure>
+            <img src="{{ url_for('img_file', filename='treespiking.png') }}" alt="Archive image: treespiking.png">
+            <figcaption>Image source: treespiking.png</figcaption>
+          </figure>
+          <figure>
+            <video controls preload="metadata">
+              <source src="{{ url_for('img_file', filename='ALF.mp4') }}" type="video/mp4">
+            </video>
+            <figcaption>Video source: ALF.mp4</figcaption>
+          </figure>
+          <figure>
+            <video controls preload="metadata">
+              <source src="{{ url_for('img_file', filename='americanHeroes.mp4') }}" type="video/mp4">
+            </video>
+            <figcaption>Video source: americanHeroes.mp4</figcaption>
+          </figure>
+          <figure>
+            <video controls preload="metadata">
+              <source src="{{ url_for('img_file', filename='TED.mp4') }}" type="video/mp4">
+            </video>
+            <figcaption>Video source: TED.mp4</figcaption>
+          </figure>
+          <figure>
+            <a class="wip-file-link" href="{{ url_for('img_file', filename='Ecodefense_ A Field Guide to Monkeywrenching _ The Anarchist Library.pdf') }}" target="_blank" rel="noopener noreferrer">
+              Open PDF: Ecodefense_ A Field Guide to Monkeywrenching _ The Anarchist Library.pdf
+            </a>
+            <figcaption>Document source: Ecodefense_ A Field Guide to Monkeywrenching _ The Anarchist Library.pdf</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const wipToggle = document.getElementById('wip-toggle');
+      const wipPanel = document.getElementById('wip-panel');
+
+      wipToggle.addEventListener('click', () => {
+        const isOpen = wipToggle.getAttribute('aria-expanded') === 'true';
+        wipToggle.setAttribute('aria-expanded', String(!isOpen));
+        wipToggle.textContent = isOpen
+          ? 'WIP concept archive (click to open)'
+          : 'WIP concept archive (click to close)';
+        wipPanel.hidden = isOpen;
+      });
+    </script>
+
+  </body>
+  </html>

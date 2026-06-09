@@ -1,0 +1,144 @@
+# Project-specific directories and files
+
+## RANDOM folder
+RANDOM/rendered/
+RANDOM/movies/
+RANDOM/introcards/
+RANDOM/include/
+RANDOM/*.7z
+RANDOM/*.dll
+RANDOM/*.dll.a
+RANDOM/ffmpeg-*/
+
+## Cult Website - media and static files
+Cult\ Website/static/
+Cult\ Website/img/
+Cult\ Website/img.zip
+
+## LiveCodingPokemonVIsual - downloads and game files
+LiveCodingPokemonVIsual/Pokemon\ Volt\ White\ 2\ Redux\ Complete\ EVless\ \(v1.4.1\)/
+LiveCodingPokemonVIsual/audio.wav
+
+## ApiWaterdata - data files
+ApiWaterdata/observations.csv
+
+# Media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.aac
+*.flac
+*.aiff
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.svg
+*.webp
+*.pdf
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Executables and compiled files
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+*.lib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Bytecode
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+.cache/
+
+# emacs/vi
+*~
+.#*
+\#*\#
+
+# pyre
+.pyre/
+
+# Game/Emulator files
+*.nds
+States/
+Screenshots/
+Cheats/
+Battery/
+StateSlots/
